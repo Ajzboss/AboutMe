@@ -36,7 +36,7 @@ const SECTIONS = [
   { t: 'What I build most', m: '3', chips: ['Data pipelines', 'LLM agents', 'MCP services'], see: [['Data pipelines: Data Engineering Intern, Amazon', 'experience', 2], ['LLM agents: Data/ML Engineer, Amazon', 'experience', 0], ['MCP services: Software Engineer, Visa', 'experience', 1]] }
 ] },
 { id: 'education', t: 'Education', m: 'UT Austin, UCLA', hint: 'Tap a school to see more.', items: [
-  { t: 'University of Texas at Austin', m: 'Now', d: 'September 2025 - June 2027', n: "Master's", l: 'Computer Science, Artificial Intelligence / Machine Learning' },
+  { t: 'University of Texas at Austin', m: 'Now', d: 'September 2025 - June 2027', n: "Master's", l: 'Computer Science, Artificial Intelligence / Machine Learning', p: 'Courses I took here:', b: ['Reinforcement Learning: bandits, dynamic programming, temporal-difference learning, policy gradients', 'Case Studies in Machine Learning: real-world datasets, data preparation, model tuning'] },
   { t: 'University of California, Los Angeles', m: '2025', d: 'September 2021 - June 2025', n: "Bachelor's", l: 'Computer Science', p: 'Courses I took here:', b: ['Operating Systems: processes, memory, file systems', 'Computer Networking: protocols, architectures, security', 'Artificial Intelligence and Deep Learning: neural networks, language processing', 'Distributed Systems: consistency, fault tolerance, scalability', 'Data Structures and Algorithms: arrays, linked lists, trees, sorting', 'Applied Numerical Computation: numerical methods, optimization', 'Software Engineering: development methods, project management', 'Natural Language Processing: text analysis, sentiment analysis'] }
 ] },
 { id: 'about', t: 'About', m: 'Who I am', hint: 'The person behind the resume.', items: [
