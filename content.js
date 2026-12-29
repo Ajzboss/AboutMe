@@ -7,7 +7,7 @@ const ME = {
   name: 'Aryan Janolkar',
   role: 'Data/ML Engineer, Amazon',
   intro: "I'm a Data/ML Engineer at Amazon in Seattle, working on LLM analytics agents and data platforms.",
-  proof: ['I build AI agents and data platforms that get launch numbers to Amazon leaders in ', '1 day', ', not ', '27'],
+  proof: ['I build ', 'AI agents', ' that turn massive data into ', 'answers people can act on'],
   links: [['LinkedIn', 'https://www.linkedin.com/in/aryan-janolkar/'], ['GitHub', 'https://github.com/Ajzboss'], ['ajano3191@g.ucla.edu', 'mailto:ajano3191@g.ucla.edu']]
 };
 const SECTIONS = [
