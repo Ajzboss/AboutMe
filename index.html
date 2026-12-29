@@ -1,253 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="color-scheme" content="light only">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Aryan Janolkar, Data/ML Engineer at Amazon in Seattle. Experience, projects, and background.">
-    <title>Aryan Janolkar | Data/ML Engineer</title>
-    <link rel="icon" type="image/x-icon" href="./favicon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="app.js"></script> <!-- JavaScript -->
+<meta charset="utf-8">
+<title>Aryan Janolkar | Data/ML Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Aryan Janolkar, Data/ML Engineer at Amazon in Seattle. Experience, projects, and background.">
+<meta name="theme-color" content="#d90416">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aryan Janolkar | Data/ML Engineer">
+<meta property="og:description" content="Data/ML Engineer at Amazon in Seattle. Experience, projects, and background.">
+<meta property="og:url" content="https://ajzboss.github.io/anni/">
+<meta property="og:image" content="https://ajzboss.github.io/anni/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Barlow:wght@500;600;700&family=Rubik+Mono+One&display=swap">
+<link rel="stylesheet" href="phantom.css">
 </head>
 <body>
-<nav>
-    <div>
-        <span class="selectable"><a href="#about-block">Home</a></span>
-        <span class="selectable"><a href="#achievements-block">Experience</a></span>
-        <span class="selectable"><a href="#education-block">Education</a></span>
-        <span class="selectable"><a href="#blog-block">Blog</a></span>
-        <span class="selectable"><a href="#projects-block">Projects</a></span>
-        <span class="selectable"><a href="#contact-block">Contact</a></span>
-        <span class="selectable" id="dark-mode-toggle">Dark Mode</span>
-        </div>
-</nav>
-    <header>
-        <h1 class="title-text">       
-            Hi! I'm Aryan Janolkar. Welcome to my personal site!
-        </h1>
-        <h2 class="subtitle-text">
-            I'm a Data/ML Engineer at Amazon in Seattle, working on LLM analytics agents and data platforms.<br>
-            Master's in Computer Science (AI/ML) at UT Austin, bachelor's in Computer Science from UCLA.
-        </h2>
-    </header>
-    <main>
-        <section id="about-block">
-            <div>
-                <h2 class="sub-heading">Who Am I?</h2>
-                <h3>I build data and ML systems, and I still love:</h3>
-                <!-- <a href="index.html"><span class="selectable">Fullstack Development</span> </a>
-                <a href="index.html"><span class="selectable">Machine Learning</span></a>
-                <a href="index.html"><span class="selectable">Hip Hop Dance</span></a>
-                <a href="index.html"><span class="selectable">Open Source</span></a> -->
-                <a href="dnd.html"><span class="selectable"> Dungeons And Dragons </span></a>
-                <a href="index.html"><span class="selectable">Game Development</span></a>
-            </div>
-               <img src="./aryan.jpg" alt="Aryan Janolkar" class="profile-pic">
-        </section>
-        <section id="achievements-block">
-            <h2 class="sub-heading">Experience</h2>
-            <div class="achievements">
-                <h3>Professional Experience</h3>
-                <p>Roles, most recent first:</p>
-                <ul>
-                    <!-- Amazon Data/ML Engineer -->
-                    <li>
-                      <strong>Data/ML Engineer, Amazon</strong>
-                      <span>May 2026 - Present, Seattle, WA</span>
-                      <ul>
-                        <li>Built a revenue-band transition forecasting model for AgentCore's S-Team goal, finding actions that hit it 3 months sooner</li>
-                        <li>Transformed AgentCore reporting to self-service LLM analytics agents, scaling to 100s of PMs, GTM and account teams across 10 primitives and 30+ metrics</li>
-                        <li>Rebuilt AgentCore exec reports with standardized AWS powered data layers, cutting time from GA to reporting from 27 days to 1 day</li>
-                      </ul>
-                    </li>
-
-                    <!-- Visa Software Engineer -->
-                    <li>
-                      <strong>Software Engineer, Visa</strong>
-                      <span>September 2025 - May 2026, Austin, TX</span>
-                      <ul>
-                        <li>Architected a natural-language-to-DB query and insights pipeline powered by a multi-model agentic MCP server</li>
-                        <li>Created an MCP/API service for big data analysis via asynchronous querying of Splunk, MySQL and Hadoop, serving 700K+ rows per hour at 99.999% availability</li>
-                      </ul>
-                    </li>
-
-                    <!-- Amazon Data Engineering Intern -->
-                    <li>
-                      <strong>Data Engineering Intern, Amazon</strong>
-                      <span>June 2025 - September 2025, Seattle, WA</span>
-                      <ul>
-                        <li>Engineered a unified monitoring and alerting system for Prime ML recommendation models, reducing analysis time 80%</li>
-                        <li>Architected an event-driven data service processing 500+ GB daily within a 1-day SLA, plus a cloud-native pipeline on AWS Lambda, QuickSight, and S3</li>
-                      </ul>
-                    </li>
-                    <!-- Machine Learning Engineering Intern, Visa -->
-                    <li>
-                      <strong>Machine Learning Engineering Intern</strong>
-                      <span>June 2024 - September 2024</span>
-                      <ul>
-                        <li>  Created Graph Neural Network that automatically identifies fraud among 1,000,000+ credit card applications</li>
-                        <li>  Developed NoSQL Neo4j ETL job to query 8.2 billion data points from Hadoop Cluster, 100x faster than SQL solution</li>
-                        <li>  Designed and implemented a modular ML pipeline with integrated testbed, PySpark pre-processing, data visualization, and containerization</li>
-                        <li>  Integrated WandB/Ray hyperparameter tuning/logging, and complex pre/post-processing systems, improving accuracy by 25%</li>
-                        <li>  Incorporated distributed training, parallelization, and CUDA integration into training loop, causing 30x speedup</li>
-                      </ul>
-                    </li>
-                  
-                    <!-- Machine Learning Researcher -->
-                    <li>
-                      <strong>Machine Learning Researcher</strong>
-                      <span>May 2023 - May 2024</span>
-                      <ul>
-                        <li>Authored paper proving diffusion models tend to memorize outliers late for ICLR Austria</li>
-                      </ul>
-                    </li>
-                  
-                    <!-- Data Engineer Intern -->
-                    <li>
-                      <strong>Software Engineer Intern, StackBaker</strong>
-                      <span>May 2023 - September 2023</span>
-                      <ul>
-                        <li>Developed multi-modal ensemble classifier (1D CNN, RNN, Transformer) with 80% accuracy</li>
-                      </ul>
-                    </li>
-                  
-                    <!-- Software Engineer Intern -->
-                    <li>
-                      <strong>Software Engineer Intern - Project Head</strong>
-                      <span>November 2019 - September 2022</span>
-                      <ul>
-                        <li>Spearheaded 4-developer team to build networking website for 600+ NGOs, increasing traffic by 130%</li>
-                      </ul>
-                    </li>
-                  
-                    <!-- AI Team Lead -->
-                    <li>
-                      <strong>Artificial Intelligence Team Lead</strong>
-                      <span>September 2023 - December 2023</span>
-                      <ul>
-                        <li>Collaborated on transformer model architecture design for RNA structure prediction</li>
-                      </ul>
-                    </li>
-                  </ul>
-                  
-            </div>
-        </section>
-        <section id="blog-block">
-            <h2 class="sub-heading">My Blog</h2>
-            <p>Here are some of my blog posts:</p>       
-            <div class="card-block vert">
-                <a href="./dnd.html">
-                    <div class="selectable">
-                            Starting Your First DnD Campaign
-                    </div>
-                </a>
-                    <div class="selectable">How I learned fullstack development</div>
-                    <div class="selectable">My journey in machine learning</div>
-                    <div class="selectable">Tips for open source contributions</div>
-                    <div class="selectable">Game development tutorials</div>
-            </div>
-        </section>
-        <section id="education-block">
-            <h2 class="sub-heading">Education</h2>
-            <div class="achievements">
-                <ul>
-                    <li><strong>University of Texas at Austin</strong> <span>September 2025 - June 2027</span>
-                      <ul><li>Master's, Computer Science, Artificial Intelligence / Machine Learning</li></ul></li>
-                    <li><strong>University of California, Los Angeles</strong> <span>September 2021 - June 2025</span>
-                      <ul><li>Bachelor's, Computer Science</li></ul></li>
-                </ul>
-            </div>
-        </section>
-        <section id="courses">
-            <h2 class="sub-heading">Courses I've Taken</h2>
-            <div class="card-block">
-                <div class="selectable">Operating Systems
-                    <div class="card-content">
-                        <p>Course Description: This course covers the fundamentals of operating systems, including process management, memory management, and file systems.</p>
-                    </div>
-                </div>
-                <div class="selectable">Computer Networking
-                    <div class="card-content">
-                        <p>Course Description: This course covers the principles of computer networking, including protocols, architectures, and security.</p>
-                    </div>
-                </div>
-                <div class="selectable">Artificial Intelligence And Deep Learning
-                    <div class="card-content">
-                        <p>Course Description: This course covers the fundamentals of artificial intelligence and deep learning, including neural networks and natural language processing.</p>
-                    </div>
-                </div>
-                <div class="selectable">Distributed Systems
-                    <div class="card-content">
-                        <p>Course Description: This course covers the principles of distributed systems, including consistency, fault tolerance, and scalability.</p>
-                    </div>
-                </div>
-                <div class="selectable">Data Structures And Algorithms
-                    <div class="card-content">
-                        <p>Course Description: This course covers the fundamentals of data structures and algorithms, including arrays, linked lists, trees, and sorting algorithms.</p>
-                    </div>
-                </div>
-                <div class="selectable">Applied Numerical Computation
-                    <div class="card-content">
-                        <p>Course Description: This course covers the principles of numerical computation, including numerical methods and optimization techniques.</p>
-                    </div>
-                </div>
-                <div class="selectable">Software Engineering
-                    <div class="card-content">
-                        <p>Course Description: This course covers the principles of software engineering, including software development methodologies and project management.</p>
-                    </div>
-                </div>
-                <div class="selectable">Natural Language Proccess
-                    <div class="card-content">
-                        <p>Course Description: This course covers the principles of natural language processing, including text analysis and sentiment analysis.</p>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-        <section id="projects-block">
-            <h2 class="sub-heading">My Personal Projects</h2>
-            <p>Here are Some Of My Projects:</p>
-            <div class="projects">
-                <span>Stanford Ribonanza RNA Folding AI: transformer architecture for RNA structure prediction, team lead</span>
-                <span>Diffusion model memorization research: paper showing diffusion models memorize outliers in later training stages</span>
-                <span><a href="https://github.com/Ajzboss/amazon-product-classification">Amazon Product Classification</a>: ML product classifier</span>
-                <span><a href="https://github.com/Ajzboss/Super-Peach-Sisters-Game">Super Peach Sisters</a>: 2D platformer game in C++</span>
-                <span>TicketMaster encrypted file database: custom encrypted file storage, team of 6, backend lead</span>
-            </div>
-            <div class="skills">
-                <h3>My Skills</h3>
-                <p>Core stack:</p>
-                    <span>Python, Java, C/C++, JavaScript, SQL</span>
-                    <span>AWS, Apache Spark, Docker, Hadoop</span>
-                    <span>PyTorch, TensorFlow, Neo4j, CUDA</span>
-                    <span>React, Node.js, GraphQL</span>
-                    <span>Data pipelines, LLM agents, MCP services</span>
-            </div>
-        </section>
-
-        <section id="contact-block">
-            <h2 class="sub-heading">Contact Me!</h2>
-            <p>If you want to reach out, feel free to contact me through:</p>
-            <div class="contact-methods">
-                <a href="https://www.linkedin.com/in/aryan-janolkar/" ><h1 class="selectable">LinkedIn<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
-                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
-                  </svg></h1></a>
-                
-                <a href ="https://github.com/Ajzboss"><h1 class="selectable">GitHub</h1></a>
-                <p>Email: <a href="mailto:ajano3191@g.ucla.edu">ajano3191@g.ucla.edu</a></p>
-            </div>   
-              </section>
-        </section>
-        
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Aryan Janolkar. All rights reserved.</p>
-    </footer>
+<div id="game">
+  <div class="stage" aria-hidden="true">
+    <div class="w w1"><canvas id="ground"></canvas></div>
+    <div class="w w2">
+      <div class="st" data-at="menu"><img src="images/poster/door.webp" width="737" height="1026" alt=""><i class="base"></i></div>
+      <div class="st" data-at="experience"><img data-src="images/poster/trunk.webp" width="806" height="1168" alt=""><i class="base"></i></div>
+      <div class="st" data-at="projects"><img data-src="images/poster/bull.webp" width="1259" height="1168" alt=""><i class="base"></i></div>
+      <div class="st" data-at="skills"><img data-src="images/poster/bench.webp" width="645" height="1118" alt=""><i class="base"></i></div>
+      <div class="st" data-at="education"><img data-src="images/poster/grad.webp" width="601" height="1168" alt=""><i class="base"></i></div>
+      <div class="st" data-at="about"><img data-src="images/poster/smile.webp" width="1021" height="1218" alt=""></div>
+      <div class="st" data-at="contact"><img data-src="images/poster/back.webp" width="463" height="1168" alt=""><i class="base"></i></div>
+      <div class="turn"><div><img data-src="images/poster/away.webp" width="474" height="1168" alt=""><i class="base"></i></div><div><img data-src="images/poster/back.webp" width="463" height="1168" alt=""><i class="base"></i></div></div>
+    </div>
+    <div class="w w3"></div>
+  </div>
+  <main id="screens"></main>
+  <nav class="bar" aria-label="Move around"><a id="tomenu" href="#menu">Menu</a><a id="tonext" href="#menu"></a></nav>
+  <button class="egg" id="egg" hidden><span class="cut" data-w="AJ"></span><b>You found the calling card.</b><small>Tap to close</small></button>
+</div>
+<article id="resume">
+<a class="back2" href="#menu">Back to the game version</a>
+<header><img src="images/portrait.jpg" width="620" height="849" alt="Aryan Janolkar in a black jacket and beanie, in front of a blue door"><div><h1>Aryan Janolkar</h1><p>I'm a Data/ML Engineer at Amazon in Seattle, working on LLM analytics agents and data platforms.</p><p><a href="https://www.linkedin.com/in/aryan-janolkar/">LinkedIn</a><br><a href="https://github.com/Ajzboss">GitHub</a><br><a href="mailto:ajano3191@g.ucla.edu">ajano3191@g.ucla.edu</a></p></div></header>
+<section><h2>Experience</h2>
+<h3>Data/ML Engineer, Amazon</h3><p>May 2026 - Present, Seattle, WA</p><ul><li>Built a revenue-band transition forecasting model for AgentCore's S-Team goal, finding actions that hit it 3 months sooner</li><li>Transformed AgentCore reporting to self-service LLM analytics agents, scaling to 100s of PMs, GTM and account teams across 10 primitives and 30+ metrics</li><li>Rebuilt AgentCore exec reports with standardized AWS powered data layers, cutting time from GA to reporting from 27 days to 1 day</li></ul>
+<h3>Software Engineer, Visa</h3><p>September 2025 - May 2026, Austin, TX</p><ul><li>Architected a natural-language-to-DB query and insights pipeline powered by a multi-model agentic MCP server</li><li>Created an MCP/API service for big data analysis via asynchronous querying of Splunk, MySQL and Hadoop, serving 700K+ rows per hour at 99.999% availability</li></ul>
+<h3>Data Engineering Intern, Amazon</h3><p>June 2025 - September 2025, Seattle, WA</p><ul><li>Engineered a unified monitoring and alerting system for Prime ML recommendation models, reducing analysis time 80%</li><li>Architected an event-driven data service processing 500+ GB daily within a 1-day SLA, plus a cloud-native pipeline on AWS Lambda, QuickSight, and S3</li></ul>
+<h3>Machine Learning Engineering Intern</h3><p>June 2024 - September 2024</p><ul><li>Created Graph Neural Network that automatically identifies fraud among 1,000,000+ credit card applications</li><li>Developed NoSQL Neo4j ETL job to query 8.2 billion data points from Hadoop Cluster, 100x faster than SQL solution</li><li>Designed and implemented a modular ML pipeline with integrated testbed, PySpark pre-processing, data visualization, and containerization</li><li>Integrated WandB/Ray hyperparameter tuning/logging, and complex pre/post-processing systems, improving accuracy by 25%</li><li>Incorporated distributed training, parallelization, and CUDA integration into training loop, causing 30x speedup</li></ul>
+<h3>Machine Learning Researcher</h3><p>May 2023 - May 2024</p><ul><li>Authored paper proving diffusion models tend to memorize outliers late for ICLR Austria</li></ul>
+<h3>Artificial Intelligence Team Lead</h3><p>September 2023 - December 2023</p><ul><li>Collaborated on transformer model architecture design for RNA structure prediction</li></ul>
+<h3>Software Engineer Intern, StackBaker</h3><p>May 2023 - September 2023</p><ul><li>Developed multi-modal ensemble classifier (1D CNN, RNN, Transformer) with 80% accuracy</li></ul>
+<h3>Software Engineer Intern - Project Head</h3><p>November 2019 - September 2022</p><ul><li>Spearheaded 4-developer team to build networking website for 600+ NGOs, increasing traffic by 130%</li></ul></section>
+<section><h2>Projects</h2>
+<h3>Stanford Ribonanza RNA Folding AI</h3><p>Team lead, on a transformer for RNA structure prediction</p><ul><li>Transformer architecture for RNA structure prediction</li></ul>
+<h3>Diffusion model memorization</h3><p>Outliers last, is how diffusion models memorize</p><ul><li>Paper showing diffusion models memorize outliers in later training stages</li></ul>
+<h3>Amazon Product Classification</h3><p>10 categories, predicted from a product's image or text</p><ul><li>Compared image models (CNN, CNN with Inception) with text models (1D CNN, LSTM, Transformer encoder)</li><li>Combined the models with weighted averaging and with a meta-model trained on their outputs</li><li>Image models in TensorFlow, text models in PyTorch</li></ul><p><a href="https://github.com/Ajzboss/amazon-product-classification">Open the code</a></p>
+<h3>Super Peach Sisters</h3><p>2D platformer, written in C++</p><ul><li>Three lives, multiple levels, and a rescue at the end of the last one</li><li>Stars give invincibility, mushrooms give higher jumps, and flowers give fireballs</li></ul><p><a href="https://github.com/Ajzboss/Super-Peach-Sisters-Game">Open the code</a></p>
+<h3>TicketMaster encrypted file database</h3><p>Backend lead, on a team of 6</p><ul><li>Custom encrypted file storage</li></ul></section>
+<section><h2>Skills</h2>
+<p><b>Languages:</b> Python, Java, C/C++, JavaScript, SQL</p>
+<p><b>Data platforms:</b> AWS, Apache Spark, Docker, Hadoop</p>
+<p><b>Machine learning:</b> PyTorch, TensorFlow, Neo4j, CUDA</p>
+<p><b>Web:</b> React, Node.js, GraphQL</p>
+<p><b>What I build most:</b> Data pipelines, LLM agents, MCP services</p></section>
+<section><h2>Education</h2>
+<h3>University of Texas at Austin</h3><p>September 2025 - June 2027</p><p>Master's, Computer Science, Artificial Intelligence / Machine Learning</p>
+<h3>University of California, Los Angeles</h3><p>September 2021 - June 2025</p><p>Bachelor's, Computer Science</p>
+<h3>Courses I've taken</h3><ul><li>Operating Systems: processes, memory, file systems</li><li>Computer Networking: protocols, architectures, security</li><li>Artificial Intelligence and Deep Learning: neural networks, language processing</li><li>Distributed Systems: consistency, fault tolerance, scalability</li><li>Data Structures and Algorithms: arrays, linked lists, trees, sorting</li><li>Applied Numerical Computation: numerical methods, optimization</li><li>Software Engineering: development methods, project management</li><li>Natural Language Processing: text analysis, sentiment analysis</li></ul></section>
+<section><h2>About</h2>
+<h3>What I do</h3><p>I'm a Data/ML Engineer at Amazon in Seattle, working on LLM analytics agents and data platforms. I'm also studying for a master's in Computer Science (AI/ML) at UT Austin, after a bachelor's at UCLA.</p>
+<h3>Dungeons and Dragons</h3><p>I build data and ML systems, and I still love Dungeons and Dragons. Two one-shots from my table:</p><ul><li>MouseGuard's Return Of The Owls</li><li>The Shore Of Dreams</li></ul>
+<h3>Game development</h3><p>I love making games too. Super Peach Sisters is a 2D platformer I wrote in C++.</p>
+<h3>Ask me about</h3><ul><li>Hip hop dance</li><li>Dungeons and Dragons</li><li>Anime and manga</li><li>Fighting games</li></ul></section>
+</article>
+<script src="content.js"></script>
+<script src="phantom.js"></script>
 </body>
 </html>
